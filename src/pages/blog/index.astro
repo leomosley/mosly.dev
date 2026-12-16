@@ -1,0 +1,21 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import { day, posts } from "../../lib/blog"
+---
+
+<Layout title="Blog">
+  <section>
+    <h2>Blog</h2>
+    <ol class="rows">
+      {
+        posts.map((post) => (
+          <li>
+            <a href={`/blog/${post.slug}`}>{post.title}</a>
+            <time>{day(post.date)}</time>
+            <p class="muted">{post.description}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Layout>

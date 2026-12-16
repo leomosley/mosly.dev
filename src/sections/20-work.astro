@@ -1,0 +1,26 @@
+---
+import { config, markdown, url } from "../lib/site"
+
+type Job = { name: string; url: string; role: string; from: string; to?: string; description?: string }
+
+const work: ReadonlyArray<Job> = config.work
+---
+
+<section>
+  <h2>Work</h2>
+  <ol class="rows">
+    {
+      work.map((job) => (
+        <li>
+          <span>
+            <a href={url(job.url)}>{job.name}</a> · {job.role}
+          </span>
+          <time>
+            {job.from} – {job.to ?? "now"}
+          </time>
+          {job.description && <p class="muted" set:html={markdown(job.description)} />}
+        </li>
+      ))
+    }
+  </ol>
+</section>

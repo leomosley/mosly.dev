@@ -1,0 +1,38 @@
+{
+  "$schema": "https://create.boring-portfolio.dev/schema.json",
+  "domain": "mosly.dev",
+  "name": "Leo",
+  "bio": "A Software Engineer and a Student @ [UoP](www.port.ac.uk). I'm passionate about **coding** and **building things**. I enjoy **full-stack web development**, developing **CLI tools**, and everything else **code**.",
+  "icon": "/icon.png",
+  "links": [
+    "github.com/leomosley",
+    "www.linkedin.com/in/leo-mosley-22b7b229b",
+    "x.com/leomosly"
+  ],
+  "work": [
+    {
+      "name": "Elanco",
+      "url": "www.elanco.com",
+      "role": "Software Engineer",
+      "from": "Jun 2025",
+      "to": "Sep 2026",
+      "description": "Contributed to the development of a internal AI chatbot that leverages LLMs, from multiple model providers, to help employees streamline workflows, content generation, and retrieve complex information. Was a key contributor to a dynamic application for mapping and visualising product team structures and hierarchies, improving visibility and resource allocation."
+    }
+  ],
+  "projects": [],
+  "github": "showcase",
+  "by": [
+    "mosly.dev",
+    "mosly.space",
+    "create.boring-portfolio.dev",
+    "example.boring-portfolio.dev",
+    "r6fetch.cc",
+    "sync.mosly.dev",
+    "pigeon.mosly.dev",
+    "dither.mosly.dev",
+    "tagthat.mosly.dev",
+    "terminal.mosly.dev",
+    "vole.mosly.dev",
+    "the-real-contribution-graph.vercel.app"
+  ]
+}

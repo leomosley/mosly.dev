@@ -1,7 +1,6 @@
 ---
 title: Hello World
-filename: hello-world.md
-date: Mar 22, 2024
+date: 2024-03-22
 description: My blog debut! In this I breakdown how I made the website your using now.
 ---
 

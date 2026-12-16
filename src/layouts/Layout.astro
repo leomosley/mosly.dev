@@ -21,7 +21,12 @@ const head = Object.values(import.meta.glob<{ default: any }>("../head/*.astro",
   <body>
     <main>
       <header>
-        <a href="/">{config.name}</a>
+        <a href="/" class="logo" aria-label={config.name}>
+          <svg viewBox="0 0 512 512" aria-hidden="true">
+            <line x1="258" y1="160" x2="145" y2="353" stroke="currentColor" stroke-width="164" stroke-linecap="round" />
+            <circle cx="366" cy="352" r="83" fill="currentColor" />
+          </svg>
+        </a>
         <span class="muted">{handle}</span>
       </header>
       <slot />
@@ -71,9 +76,12 @@ const head = Object.values(import.meta.glob<{ default: any }>("../head/*.astro",
     justify-content: space-between;
     align-items: center;
   }
-  header a {
-    font-weight: 700;
-    text-decoration: none;
+  .logo {
+    display: flex;
+  }
+  .logo svg {
+    width: 1.75rem;
+    height: 1.75rem;
   }
   footer {
     margin-top: auto;

@@ -4,6 +4,12 @@
   "name": "Leo",
   "bio": "A Software Engineer and a Student @ [UoP](www.port.ac.uk). I'm passionate about **coding** and **building things**. I enjoy **full-stack web development**, developing **CLI tools**, and everything else **code**.",
   "icon": "/icon.png",
+  "sections": [
+    "work",
+    "projects",
+    "contributions",
+    "blog"
+  ],
   "links": [
     "github.com/leomosley",
     "www.linkedin.com/in/leo-mosley-22b7b229b",
